@@ -121,4 +121,4 @@ PokeAPI2/
 
 ## Autor
 
-Proyecto desarrollado por EddieDev14.
+Proyecto desarrollado por Ricardo Navarrete.
