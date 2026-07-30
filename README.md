@@ -6,7 +6,7 @@ El proyecto funciona como un sitio estatico: no usa `npm`, bundlers ni framework
 
 ## Demo
 
-- Produccion: `https://pokedexius.vercel.app/`
+- Produccion: `https://ricardonavarretedev.github.io/PokeApi/`
 
 ## Caracteristicas
 
